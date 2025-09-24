@@ -1,0 +1,28 @@
+
+
+<header>
+  <nav class="container">
+    <a class="logo">
+      <img src="assets/logo.png" alt="Dynamic Residential Care Logo" />
+    </a>
+
+   <a routerLink="/" routerLinkActive="active" >Home</a>
+<a routerLink="/about" routerLinkActive="active">About</a>
+
+
+
+ 
+      <a routerLink="/services" class="dropbtn">Services</a>
+    
+
+    <a routerLink="/contact" routerLinkActive="active">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="container">
+  &copy; {{ currentYear }} Dynamic Residential Care LLC — All rights reserved.
+</footer>
